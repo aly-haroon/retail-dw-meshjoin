@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+data/*
+!data/README.md
+last_run_summary.txt
